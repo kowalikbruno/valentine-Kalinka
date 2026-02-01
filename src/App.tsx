@@ -2,7 +2,7 @@ import Kalinka from "./assets/Kalinka.jpg";
 import { useState, useEffect, useRef, useCallback } from 'react'
 import './App.css'
 
-const VALENTINE_NAME = import.meta.env.VITE_VALENTINE_NAME || 'Beautiful'
+const VALENTINE_NAME = import.meta.env.VITE_VALENTINE_NAME || 'Kalinko'
 const LANGUAGE = import.meta.env.VITE_LANGUAGE || 'EN'
 
 const translations = {
